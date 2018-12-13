@@ -1,30 +1,22 @@
-Welcome to Mentorship System Backend Wiki!
+Welcome to MIT Event Booking Portal front end!
 
 # About
 
-Mentorship System is an application that matches women in tech to mentor each other, on career development, through 1:1 relations during a certain period of time. This is the backend of this system.
+MIT Event Booking Portal is a web application to facilitate the process of booking classrooms, auditoriums and lecture halls for conducting events and workshops by different student run clubs or groups at MIT, Manipal. Until now, the 3 step pen-paper based procedure was cumbersome as it involved manual checking for available rooms and running behind college authorities seeking their permission. We have made an attempt to automate this process and go digital via our web portal. This is the backend of this system.
 
-This project was proposed as [an original project of Google Summer of Code](https://summerofcode.withgoogle.com/projects/#5331289322815488) 2018 edition, by [Isabel Costa](https://github.com/isabelcosta). Isabel was mentored by [Dilushi](https://github.com/Dilu9218), [Murad](https://github.com/m-murad), [Roopal](https://github.com/roopalJazz) and [May](https://github.com/exactlymay) as a project manager. You can see Isabel's [proposal here](https://docs.google.com/document/d/1TkyLWbVyW9WHEoqFBwpE1GE6vDRf7aoITT6i7tBFKsw).
+# Cribbl Open Source
 
-You can learn more about the idea through ["Mentorship System by Systers"](https://medium.com/systers-opensource/mentorship-system-by-systers-52dbe1275d9f) blog post.
+We engage the community by contributing to open source, collaborating with the global community, and learning/enhancing our coding skills. We are committed to providing a safe, positive online community for our many volunteers that offer their skills, time, and commitment to our projects.
 
-You can find the Android application that uses this backend here: [systers/mentorship-android](https://github.com/systers/mentorship-android)
-
-# Systers Open Source
-
-Systers is an international community for all women involved in the technical aspects of computing. We welcome the participation of women technologists of all ages and at any stage of their studies or careers.
-
-We engage our community by contributing to open source, collaborating with the global community, and learning/enhancing our coding skills. We are committed to providing a safe, positive online community for our many volunteers that offer their skills, time, and commitment to our projects.
-
-In order to engage with the community, you can sign up on [Systers Open Source Slack](http://systers.io/slack-systers-opensource/).
+In order to engage with the community, you can sign up on [Cribbl Open Source Gitter](https://gitter.im/cribbl/).
 
 # Code of Conduct
 
 A primary goal of Systers is to be inclusive of the largest number of contributors, with the most varied and diverse backgrounds possible. As such, we are committed to providing a friendly, safe, and welcoming environment for all, regardless of gender, sexual orientation, ability, ethnicity, socioeconomic status, and religion (or lack thereof).
 
-See the full [Code of Conduct](http://systers.io/code-of-conduct) and the [Reporting Guidelines](http://systers.io/reporting-guidelines).
+See the full [Code of Conduct](https://github.com/cribbl/miteb-frontend/blob/master/.github/code_of_conduct.md).
 
 # Contact
 
-You can reach us at [Systers Open Source Slack](http://systers.io/slack-systers-opensource/).
-This project is discussed on the **#mentorship-system** channel. Feel free to ping the **@mentorship-team on Slack** about this project.
+You can reach us at [Cribbl Open Source Gitter](https://gitter.im/cribbl/).
+This project is discussed on the **#miteb-frontend** channel.
