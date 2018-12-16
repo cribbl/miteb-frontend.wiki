@@ -26,14 +26,14 @@ Before you start working check the [Contribution Guidelines](https://github.com/
 5. Move to the backend directory
     - Install dependencies: `npm i`
     - Create the environment file `cp .env.example .env`
-    - Set the [environment variables]() in the `.env` file
+    - Set the [environment variables](https://github.com/cribbl/miteb-frontend/wiki/Environment-Variables) in the `.env` file
     - Place the config file
     - Setup initial firebase: `node setup.js`
     - Start backend locally: `npm start`
 6. Move to the frontend directory
     - Install dependencies: `npm i`
     - Create the environment file `cp .env.example .env`
-    - Set the [environment variables]() in the `.env` file
+    - Set the [environment variables](https://github.com/cribbl/miteb-frontend/wiki/Environment-Variables) in the `.env` file
     - Start frontend locally: `npm start`
 
 
