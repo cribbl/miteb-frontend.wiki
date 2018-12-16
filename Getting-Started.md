@@ -14,19 +14,36 @@ Here's what you can do to know more about the project:
 3. Ask maintainers, on the issue's comment section, if you can work on it;
 4. Once you get approval you can start working on it!
 
-## Start working
+
+## Setting Up
 
 Before you start working check the [Contribution Guidelines](https://github.com/cribbl/miteb-frontend/.github/CONTRIBUTING.md) to make sure you can follow the best practises.
 
-**In short:**
-
-1. [Fork the project](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#fork) into your profile;
-2. [Clone the project](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#clone) into your workspace on your computer;
+1. [Fork](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#fork) the [frontend](https://github.com/cribbl/miteb-frontend) and [backend](https://github.com/cribbl/miteb-backend) projects into your profile;
+2. [Clone the projects](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#clone) into your workspace on your computer;
 3. [Setup remotes](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#remote) to keep your `master` branch with cribbl repository;
-4. Create a specific branch based from `master` branch for your specific feature;
-5. Start coding;
-6. Make sure you follow this [Commit Message Style Guide](https://github.com/cribbl/miteb-frontend/wiki/Commit-Message-Style-Guide);
-7. Once you finish working on your issue, submit a Pull Request (PR) [(following the template provided)](https://github.com/cribbl/miteb-frontend/.github/PULL_REQUEST_TEMPLATE.md);
-8. If the reviewers request changes on your PR, make the changes (this can be a back and forth process where you make changes according to reviewers feedback);
-9. Make sure when you finish your changes you squash your commits into a single commit;
+4. [Create a Firebase Project](https://github.com/cribbl/miteb-frontend/wiki/Create-Firebase-Project) from your google account;
+5. Move to the backend directory
+    - Install dependencies: `npm i`
+    - Create the environment file `cp .env.example .env`
+    - Set the [environment variables]() in the `.env` file
+    - Place the config file
+    - Setup initial firebase: `node setup.js`
+    - Start backend locally: `npm start`
+6. Move to the frontend directory
+    - Install dependencies: `npm i`
+    - Create the environment file `cp .env.example .env`
+    - Set the [environment variables]() in the `.env` file
+    - Start frontend locally: `npm start`
+
+
+## Start Working
+Once you have the frontend and backend running locally, you can start working on the issues.
+
+1. Create a specific branch based from `master` branch for your specific feature;
+2. Start coding;
+3. Make sure you follow this [Commit Message Style Guide](https://github.com/cribbl/miteb-frontend/wiki/Commit-Message-Style-Guide);
+4. Once you finish working on your issue, submit a Pull Request (PR) [(following the template provided)](https://github.com/cribbl/miteb-frontend/.github/PULL_REQUEST_TEMPLATE.md);
+5. If the reviewers request changes on your PR, make the changes (this can be a back and forth process where you make changes according to reviewers feedback);
+6. Make sure when you finish your changes you squash your commits into a single commit;
 10. Once the reviewers approve your PR, they can merge and your code will finally be part of the main repository!
