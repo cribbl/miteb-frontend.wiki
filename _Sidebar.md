@@ -9,10 +9,7 @@
 
 **Documentation**
 
-* Project Requirements
 * Setup and Install
     * [Fork, Clone and Remote](Fork,-Clone-&-Remote)
+    * [Setup Firebase Project](Create-Firebase-Project)
     * [Export Environment Variables](Environment-Variables)
-* Initial Docs
-    * [Backend Documentation](https://docs.google.com/document/d/1qDTJK-ItAaek5ZBSLd4i8ShxLDcU5D2b4ZdIBTNxEJM/edit?usp=sharing)
-    * [App Documentation](https://docs.google.com/document/d/1RhYMjyd1yhAWarO7spRWOYm-KNgFsO9rNgO6ssnEC-o/edit?usp=sharing)
