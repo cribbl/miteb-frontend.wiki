@@ -12,7 +12,7 @@ Here's what you can do to know more about the project:
 1. Check the [available issues](https://github.com/cribbl/miteb-frontend/issues?q=is%3Aissue+is%3Aopen+label%3A%22Status%3A+Available%22) (that anyone can contribute to) or [first timers only issues](https://github.com/cribbl/miteb-frontend/labels/First%20Timers%20Only) (just for first time contributors in this project);
 2. Choose one issue you want to work on;
 3. Ask maintainers, on the issue's comment section, if you can work on it;
-4. Once you get approval you can start working on it!
+4. Once you get their approval you can start working on it!
 
 
 ## Setting Up
@@ -21,14 +21,14 @@ Before you start working check the [Contribution Guidelines](https://github.com/
 
 1. [Fork](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#fork) the [frontend](https://github.com/cribbl/miteb-frontend) and [backend](https://github.com/cribbl/miteb-backend) projects into your profile;
 2. [Clone the projects](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#clone) into your workspace on your computer;
-3. [Setup remotes](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#remote) to keep your `master` branch with cribbl repository;
+3. [Setup remotes](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#remote) to keep your `master` branch in sync with the cribbl repository (upstream);
 4. [Create a Firebase Project](https://github.com/cribbl/miteb-frontend/wiki/Create-Firebase-Project) from your google account;
 5. Move to the backend directory
     - Install dependencies: `npm i`
     - Create the environment file `cp .env.example .env`
     - Set the [environment variables](https://github.com/cribbl/miteb-frontend/wiki/Environment-Variables) in the `.env` file
     - Place the config file
-    - Setup initial firebase: `node setup.js`
+    - Basic firebase setup: `node setup.js`
     - Start backend locally: `npm start`
 6. Move to the frontend directory
     - Install dependencies: `npm i`
