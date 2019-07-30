@@ -4,7 +4,7 @@
     * [Commit Message Style Guide](Commit-Message-Style-Guide)
     * [Quality Assurance Test Cases](Quality-Assurance)
 
-**Documentation**
+* [Documentation](documentation)
 
 * Setup and Install
     * [Fork, Clone and Remote](Fork,-Clone-&-Remote)
