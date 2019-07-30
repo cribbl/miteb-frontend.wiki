@@ -7,14 +7,6 @@ Here's what you can do to know more about the project:
 - You can join room [#miteb-frontend](https://gitter.im/cribbl/miteb-frontend) channel on [Cribbl Open Source Gitter](https://gitter.im/cribbl/), to see or participate in the project's discussion;
 - You can browse the code on GitHub or even on your workspace after [cloning it](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#clone).
 
-## Choose a working item
-
-1. Check the [available issues](https://github.com/cribbl/miteb-frontend/issues?q=is%3Aissue+is%3Aopen+label%3A%22Status%3A+Available%22) (that anyone can contribute to) or [first timers only issues](https://github.com/cribbl/miteb-frontend/labels/First%20Timers%20Only) (just for first time contributors in this project);
-2. Choose one issue you want to work on;
-3. Ask maintainers, on the issue's comment section, if you can work on it;
-4. Once you get their approval you can start working on it!
-
-
 ## Setting Up
 
 Before you start working check the [Contribution Guidelines](https://github.com/cribbl/miteb-frontend/.github/CONTRIBUTING.md) to make sure you can follow the best practises.
@@ -36,6 +28,12 @@ Before you start working check the [Contribution Guidelines](https://github.com/
     - Set the [environment variables](https://github.com/cribbl/miteb-frontend/wiki/Environment-Variables) in the `.env` file
     - Start frontend locally: `npm start`
 
+## Choose a working item
+
+1. Check the [available issues](https://github.com/cribbl/miteb-frontend/issues?q=is%3Aissue+is%3Aopen+label%3A%22Status%3A+Available%22) (that anyone can contribute to) or [first timers only issues](https://github.com/cribbl/miteb-frontend/labels/First%20Timers%20Only) (just for first time contributors in this project);
+2. Choose one issue you want to work on;
+3. Ask maintainers, on the issue's comment section, if you can work on it;
+4. Once you get their approval you can start working on it!
 
 ## Start Working
 Once you have the frontend and backend running locally, you can start working on the issues.
