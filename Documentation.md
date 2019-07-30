@@ -1,3 +1,6 @@
+## Tech Stack
+We have a React/Redux frontend and a NodeJS/Express backend that uses Firebase for persistence.
+
 ## Onboarding a club onto the Room Booking Portal
 Consider the newly created imaginary club XYZ.
 
