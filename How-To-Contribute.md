@@ -7,6 +7,9 @@ Here's what you can do to know more about the project:
 - You can join room [#miteb-frontend](https://gitter.im/cribbl/miteb-frontend) channel on [Cribbl Open Source Gitter](https://gitter.im/cribbl/), to see or participate in the project's discussion;
 - You can browse the code on GitHub or even on your workspace after [cloning it](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#clone).
 
+## Contributing to our Documentation
+Documentation is very important for any open source project and we welcome all contributions to our Documentation. If you are new to the community this is an amazing way to get to know more about the project and help the community at the same time!
+
 ## Setting Up
 
 1. [Fork](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#fork) the [frontend](https://github.com/cribbl/miteb-frontend) and [backend](https://github.com/cribbl/miteb-backend) projects into your profile;
