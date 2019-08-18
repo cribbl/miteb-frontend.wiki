@@ -9,8 +9,6 @@ Here's what you can do to know more about the project:
 
 ## Setting Up
 
-Before you start working check the [Contribution Guidelines](https://github.com/cribbl/miteb-frontend/.github/CONTRIBUTING.md) to make sure you can follow the best practises.
-
 1. [Fork](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#fork) the [frontend](https://github.com/cribbl/miteb-frontend) and [backend](https://github.com/cribbl/miteb-backend) projects into your profile;
 2. [Clone the projects](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#clone) into your workspace on your computer;
 3. [Setup remotes](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#remote) to keep your `master` branch in sync with the cribbl repository (upstream);
