@@ -1,5 +1,4 @@
 # MIT Event Booking Portal
-* [Getting Started](Getting-Started)
 * [How to Contribute](How-to-Contribute)
     * [Commit Message Style Guide](Commit-Message-Style-Guide)
 
