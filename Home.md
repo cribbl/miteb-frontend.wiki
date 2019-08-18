@@ -1,4 +1,4 @@
-Welcome to MIT Event Booking Portal front end!
+Welcome to MIT Event Booking Portal front end!!
 
 # About
 
