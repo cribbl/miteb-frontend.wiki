@@ -10,12 +10,6 @@ We engage the community by contributing to open source, collaborating with the g
 
 In order to engage with the community, you can sign up on [Cribbl Open Source Gitter](https://gitter.im/cribbl/).
 
-# Code of Conduct
-**TODO** Change this
-A primary goal of Systers is to be inclusive of the largest number of contributors, with the most varied and diverse backgrounds possible. As such, we are committed to providing a friendly, safe, and welcoming environment for all, regardless of gender, sexual orientation, ability, ethnicity, socioeconomic status, and religion (or lack thereof).
-
-See the full [Code of Conduct](https://github.com/cribbl/miteb-frontend/blob/master/.github/code_of_conduct.md).
-
 # Contact
 
 You can reach us at [Cribbl Open Source Gitter](https://gitter.im/cribbl/).
