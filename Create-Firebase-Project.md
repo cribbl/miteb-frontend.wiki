@@ -5,10 +5,3 @@
 5. Copy the downloaded key to the base folder of the project and rename the file to **config.json**
 6. In **setup.js** change the **database URL**, you'll get the database URL from the Service account tab in Firebase console.
 7. Run **node setup.js** to initialize dummy data in your Firebase DB. Check database Tab in your Firebase Project console to check whether or not nodes were created.
-8. **TODO** In the **.env** file set the(you can find most of these configs in the config.json file) 
-    * Path to firebase config
-    * Firebase Database URL
-    * Firebase Private Key
-    * Firebase Client Email
-    * Firebase Project ID
-    * Firebase Storage Bucket - For this you have to setup Storage in Firebase Project Console.
