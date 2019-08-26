@@ -20,8 +20,7 @@ Documentation is very important for any open source project and we welcome all c
     - Install dependencies: `npm i`
     - Create the environment file `cp .env.example .env`
     - Set the [environment variables](https://github.com/cribbl/miteb-frontend/wiki/Environment-Variables) in the `.env` file
-    - Place the config file in the root directory
-    - Basic firebase setup: `node setup.js`
+    - Run `node setup.js` to initialize dummy data in your Firebase DB. Check database tab in your Firebase Project console to check whether or not nodes were created.
     - Start backend locally: `npm start`
 6. Move to the frontend directory
     - Install dependencies: `npm i`
