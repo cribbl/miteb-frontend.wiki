@@ -5,3 +5,4 @@
 5. Copy the downloaded key to the backend directory and rename the file to **config.json**
 6. In **setup.js** change the **database URL**, you'll get the database URL from the Service account tab in Firebase console.
 7. Go to the `Authentication` section of your project. Go to `Sign-in method` and enable `Email/Password`
+8. Go to the `Database` section of your project. Under the `rules` tab set both of the rules (read and write) to `true`.
