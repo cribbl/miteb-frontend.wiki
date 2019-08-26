@@ -27,6 +27,8 @@ Documentation is very important for any open source project and we welcome all c
     - Create the environment file `cp .env.example .env`
     - Set the [environment variables](https://github.com/cribbl/miteb-frontend/wiki/Environment-Variables) in the `.env` file
     - Start frontend locally: `npm start`
+7. Go to `localhost:3000/` and the homepage of the portal should be visible. You can login with a dummy id that we have created for you before hand. (Remember `setup.js` ? It created some dummy users too!)
+Login with id as `dummymitclub@gmail.com` and password as `Password@1234`.
 
 ## Choose a working item
 
