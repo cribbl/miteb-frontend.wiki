@@ -24,6 +24,7 @@ SENDER_EMAIL=<your_gmail_id>
 SENDER_EMAIL_PASSWORD=<your_gmail_password>
 ```
 **NOTE**: 
+- No need to enter the values in quotes.
 - No need to enter `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `AUTHORIZATION_SECRET` and `FIREBASE_STORAGE_BUCKET`.
 - `FIREBASE_DATABASE_URL` can be obtained in the `service accounts` tab in the project settings of your firebase project
 - For rest of the `FIREBASE_*` environment variables you will find the required values in the `config.json` file downloaded while [creating firebase project](create-firebase-project)
