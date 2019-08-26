@@ -4,7 +4,7 @@ Hello Newcomer, here are some tips to help you get started contributing to this 
 
 Here's what you can do to know more about the project:
 - Read Documentation available on [GitHub Wiki](https://github.com/cribbl/miteb-frontend/wiki) and [README](https://github.com/cribbl/miteb-frontend/blob/master/README.md);
-- You can join room [#miteb-frontend](https://gitter.im/cribbl/miteb-frontend) channel on [Cribbl Open Source Gitter](https://gitter.im/cribbl/), to see or participate in the project's discussion;
+- You can join us on [Slack](https://join.slack.com/t/mitroombooking/shared_invite/enQtNzQwMzEyMDQwNTM0LTUyODUyOTRmMzk2ODM0MTljNmE0M2RiYzgwZGZhNzM5NTViNjBmNzMyNGNiODE4YWM2MmIzNWVkYjU1ODVhZjE), to see or participate in the project's discussion;
 - You can browse the code on GitHub or even on your workspace after [cloning it](https://github.com/cribbl/miteb-frontend/wiki/Fork,-Clone-&-Remote#clone).
 
 ## Contributing to our Documentation
