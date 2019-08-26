@@ -4,3 +4,4 @@
 4. In the Firebase Console click on project settings and navigate to **Service accounts** and click on **Generate new Private Key**.
 5. Copy the downloaded key to the backend directory and rename the file to **config.json**
 6. In **setup.js** change the **database URL**, you'll get the database URL from the Service account tab in Firebase console.
+7. Go to the `Authentication` section of your project. Go to `Sign-in method` and enable `Email/Password`
