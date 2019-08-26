@@ -24,7 +24,7 @@ SENDER_EMAIL=<your_gmail_id>
 SENDER_EMAIL_PASSWORD=<your_gmail_password>
 ```
 **NOTE**: 
-- No need to enter the values in quotes.
-- No need to enter `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `AUTHORIZATION_SECRET` and `FIREBASE_STORAGE_BUCKET`.
-- `FIREBASE_DATABASE_URL` can be obtained in the `service accounts` tab in the project settings of your firebase project
+- Don't enter the values in quotes.
+- You can find the values of environment variables for frontend on navigating to the project settings of your firebase project console. The general tab should contain all the necessary values.
+- No need to enter `REACT_APP_STORAGE_BUCKET`, `REACT_APP_MESSAGING_SENDER_ID`, `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `AUTHORIZATION_SECRET` and `FIREBASE_STORAGE_BUCKET`.
 - For rest of the `FIREBASE_*` environment variables you will find the required values in the `config.json` file downloaded while [creating firebase project](create-firebase-project)
