@@ -12,5 +12,4 @@ In order to engage with the community, you can sign up on [Cribbl Open Source Gi
 
 # Contact
 
-You can reach us at [Cribbl Open Source Gitter](https://gitter.im/cribbl/).
-This project is discussed on the **#miteb-frontend** channel.
+You can reach us at [Cribbl Open Source Slack](https://join.slack.com/t/mitroombooking/shared_invite/enQtNzQwMzEyMDQwNTM0LTUyODUyOTRmMzk2ODM0MTljNmE0M2RiYzgwZGZhNzM5NTViNjBmNzMyNGNiODE4YWM2MmIzNWVkYjU1ODVhZjE).
